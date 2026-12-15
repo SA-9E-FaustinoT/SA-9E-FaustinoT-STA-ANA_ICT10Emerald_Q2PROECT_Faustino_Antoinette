@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meet the Creator</title>
+
+    <!-- PyScript -->
+    <link rel="stylesheet"
+    href="https://pyscript.net/releases/2025.3.1/core.css">
+
+       <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <script type="module"
+    src="https://pyscript.net/releases/2025.3.1/core.js">
+    </script>
+
+     <!-- Because we wanna be extra, we will use internal css! -->
+    <style>
+
+        /* PAGE BACKGROUND */
+        body {
+             font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+            background: url('https://i.pinimg.com/736x/ad/2e/e1/ad2ee19e072c9b2af548d08a5fefc0c0.jpg') no-repeat center center fixed;
+            margin: 0;
+            padding: 40px 15px;
+        }
+
+        /* Card styling */
+        .main-card {
+            background-color: rgb(246, 200, 250);
+            max-width: 650px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #7656a5;
+            font-weight: bold;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 15px;
+            margin-bottom: 25px;
+            background-color: #7656a5;
+            border-radius: 15px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: #fbc2eb;
+        }
+
+        /* ABOUT ME */
+        .about {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .profile-image {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #d9c5f5;
+        }
+
+        .about h2 {
+            color: #7656a5;
+        }
+
+        /* EXPANDABLE SECTIONS WITH THE INFORMATION INSIDE */
+        details {
+            background-color: #be9eff;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 12px;
+        }
+        /* THE HEADER FOR EXPANDABLE SECTIONS */
+        summary {
+            font-weight: bold;
+            color: #7656a5;
+            cursor: pointer;
+        }
+
+        .content {
+            padding: 10px;
+            color: #444;
+            white-space: pre-line;
+            line-height: 1.7;
+        }
+
+         /* Very simple footer styling */
+        .footer-text{
+            font-size:0.9rem;
+            color:#7656a5;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            color: #888;
+            margin-top: 25px;
+            font-size: 13px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+     <!-- NAVBAR -->
+        <nav class="navbar">
+
+            <a class="nav-link" href="index.html">Home Page</a>
+
+            <a class="nav-link" href="index1.html">Position Checker</a>
+
+            <a class="nav-link" href="index2.html">School Club Members</a>
+
+            <a class="nav-link" href="index3.html">Creator!</a>
+
+        </nav>
+
+    <div class="main-card">
+
+        <h1>Meet the Creator!</h1>
+
+        <!-- 
+        For these parts, I did some research and discovered the details and summary tag,
+        which create an interactive dropdown widget together where details is the information 
+        and summary is the clicable portion to acess the info. ^ ^
+         -->
+
+        <!-- ABOUT ME -->
+        <div class="about" id="about">
+
+            <img
+                src="https://media.discordapp.net/attachments/1123107352091045919/1582368715100655627/5A2D38A6-11C7-45DF-A2C2-F79D91C73470.jpg?ex=6b227f34&is=6b212db4&hm=bcb958a417d53f3986af178f847fc8affdc486d2b52151763d55f1920ced3f15&format=webp"
+                alt="My profile picture"
+                class="profile-image"
+            >
+
+            <h2 id="name">Loading name...</h2>
+
+            <p id="introduction">
+                Loading introduction...
+            </p>
+
+        </div>
+
+        <!-- HOBBIES -->
+        <details id="hobbies-section">
+
+            <summary>My Hobbies</summary>
+
+            <div class="content" id="hobbies"></div>
+
+        </details>
+
+        <!-- FAV SUBJECTS -->
+        <details id="Fav subjects-section">
+
+            <summary>My Favourite Subjects</summary>
+
+            <div class="content" id="Fav subjects"></div>
+
+        </details>
+
+        <!-- FAVORITE ANIMES -->
+        <details id="favorites-section">
+
+            <summary>My Favorite Animes</summary>
+
+            <div class="content" id="favorites"></div>
+
+        </details>
+
+        <!-- DREAMS -->
+        <details>
+
+            <summary>My Dreams</summary>
+
+            <div class="content" id="dream"></div>
+
+        </details>
+
+        <!-- FAVORITE QUOTE -->
+        <details>
+
+            <summary>My Favorite Quote</summary>
+
+            <div class="content" id="quote"></div>
+
+        </details>
+
+    </div>
+    <!-- CONNECTS TO PYTHON -->
+    <script type="py" src="./main3.py"></script>
+
+    <div class="card-footer bg-light text-center footer-text">
+
+                    <i class="bi bi-lightbulb-fill text-warning"></i>
+                    Project • 2nd Quarter • Antoinette Claire Inguillo Faustino 10-Emerald
+
+
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
